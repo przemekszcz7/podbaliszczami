@@ -1,0 +1,6 @@
+{
+  "name": "Osada pod Baliszczami",
+  "description": "Domki całoroczne w Terce, Bieszczady. Domek Bocian i Domek Niedźwiadek, 100m od Solinki.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

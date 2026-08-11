@@ -1,0 +1,1466 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Osada pod Baliszczami – Domki w Bieszczadach · Terka</title>
+    <meta name="description" content="Osada pod Baliszczami — domki całoroczne w Terce, Bieszczady. Domek Bocian i Domek Niedźwiadek, 100m od Solinki. Rezerwacje: 692 196 729" />
+    <link rel="icon" type="image/jpeg" href="https://i.ibb.co/DPYshThj/280612309-146694561259127-3544269504972317734-n.jpg" />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Caveat:wght@400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+
+    <style>
+      :root {
+        --bg: #F4F0E6;
+        --surface: #FBF8F0;
+        --forest-dark: #1E2A1A;
+        --forest-mid: #3A5230;
+        --forest-light: #5C7A4C;
+        --timber: #6B4A2E;
+        --muted: #9A9078;
+        --text: #22200E;
+        --border: #E0D8C0;
+        --font-serif: 'Playfair Display', serif;
+        --font-sans: 'Barlow', sans-serif;
+        --font-hand: 'Caveat', cursive;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        font-family: var(--font-sans);
+        background-color: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+
+      body {
+        overflow-x: hidden;
+      }
+
+      h1, h2, h3, h4 {
+        font-family: var(--font-serif);
+        color: var(--forest-dark);
+        font-weight: 700;
+      }
+
+      .handwriting {
+        font-family: var(--font-hand);
+        color: var(--forest-mid);
+      }
+
+      /* Ornamental Divider */
+      .ornament {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 16px;
+        margin: 40px auto;
+        max-width: 360px;
+      }
+
+      .orn-line {
+        height: 1px;
+        flex: 1;
+        background-color: var(--border);
+      }
+
+      .orn-mark {
+        font-size: 1.3rem;
+        color: var(--forest-mid);
+      }
+
+      /* Container */
+      .container {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+
+      section {
+        padding: 92px 0;
+      }
+
+      /* Sticky Navigation */
+      header.site-header {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        background-color: rgba(251, 248, 240, 0.95);
+        backdrop-filter: blur(8px);
+        border-bottom: 1px solid var(--border);
+      }
+
+      .nav-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        height: 84px;
+      }
+
+      .brand-logo {
+        text-decoration: none;
+        display: flex;
+        flex-direction: column;
+      }
+
+      .brand-main {
+        font-family: var(--font-sans);
+        font-weight: 300;
+        font-size: 0.85rem;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        color: var(--timber);
+        line-height: 1;
+      }
+
+      .brand-sub {
+        font-family: var(--font-serif);
+        font-weight: 700;
+        font-size: 1.35rem;
+        color: var(--forest-dark);
+        line-height: 1.1;
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 28px;
+        list-style: none;
+      }
+
+      .nav-links a {
+        text-decoration: none;
+        color: var(--text);
+        font-weight: 500;
+        font-size: 0.95rem;
+        transition: color 0.2s ease;
+      }
+
+      .nav-links a:hover {
+        color: var(--forest-mid);
+      }
+
+      .btn-pill {
+        display: inline-block;
+        padding: 9px 20px;
+        border: 1.5px solid var(--forest-mid);
+        color: var(--forest-mid);
+        border-radius: 50px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        text-decoration: none;
+        transition: all 0.25s ease;
+      }
+
+      .btn-pill:hover {
+        background-color: var(--forest-mid);
+        color: #FFF;
+      }
+
+      /* CSS Mobile Hamburger */
+      .nav-toggle-input {
+        display: none;
+      }
+
+      .hamburger {
+        display: none;
+        flex-direction: column;
+        gap: 5px;
+        cursor: pointer;
+        padding: 8px;
+        z-index: 101;
+      }
+
+      .hamburger span {
+        width: 26px;
+        height: 2px;
+        background-color: var(--forest-dark);
+        border-radius: 2px;
+        transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.25s ease, background-color 0.3s ease;
+      }
+
+      /* Hero Section */
+      .hero {
+        min-height: 100vh;
+        position: relative;
+        display: flex;
+        align-items: center;
+        background: linear-gradient(180deg, rgba(30, 42, 26, 0.65) 0%, rgba(30, 42, 26, 0.86) 100%),
+                    url('https://i.ibb.co/mry5wY2P/471642406-619514883977090-6304088122670778483-n.jpg') center/cover no-repeat;
+        color: #FFF;
+        padding: 120px 0 80px 0;
+      }
+
+      .hero-content {
+        max-width: 820px;
+      }
+
+      .hero-badge {
+        display: inline-block;
+        font-size: 0.85rem;
+        letter-spacing: 2.5px;
+        text-transform: uppercase;
+        color: #D3E0CD;
+        background: rgba(58, 82, 48, 0.6);
+        padding: 6px 16px;
+        border-radius: 4px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        margin-bottom: 20px;
+      }
+
+      .hero-title {
+        font-size: 4rem;
+        line-height: 1.05;
+        color: #FFF;
+        margin-bottom: 8px;
+      }
+
+      .hero-sub {
+        display: block;
+        font-family: var(--font-hand);
+        font-size: 3.8rem;
+        color: #A8C39B;
+        font-weight: 600;
+        margin-top: -6px;
+      }
+
+      .hero-tagline {
+        font-size: 1.25rem;
+        font-weight: 300;
+        color: #E6EFE2;
+        margin-bottom: 32px;
+        max-width: 680px;
+      }
+
+      .chips-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-bottom: 40px;
+      }
+
+      .chip {
+        background: rgba(251, 248, 240, 0.15);
+        backdrop-filter: blur(6px);
+        border: 1px solid rgba(255, 255, 255, 0.25);
+        padding: 8px 18px;
+        border-radius: 50px;
+        font-size: 0.92rem;
+        color: #FBF8F0;
+      }
+
+      .hero-ctas {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+      }
+
+      .btn-primary {
+        background-color: var(--forest-mid);
+        color: #FFF;
+        padding: 14px 28px;
+        border-radius: 4px;
+        text-decoration: none;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+        transition: background-color 0.2s ease;
+        border: 1px solid var(--forest-mid);
+      }
+
+      .btn-primary:hover {
+        background-color: var(--forest-light);
+      }
+
+      .btn-secondary {
+        background-color: transparent;
+        color: #FFF;
+        padding: 14px 28px;
+        border-radius: 4px;
+        text-decoration: none;
+        font-weight: 600;
+        border: 1px solid rgba(255, 255, 255, 0.5);
+        transition: all 0.2s ease;
+      }
+
+      .btn-secondary:hover {
+        background-color: rgba(255, 255, 255, 0.15);
+        border-color: #FFF;
+      }
+
+      /* O Nas Section */
+      .about-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 48px;
+        align-items: center;
+      }
+
+      .about-text h2 {
+        font-size: 2.6rem;
+        margin-bottom: 6px;
+      }
+
+      .about-text .handwriting-sub {
+        font-size: 2rem;
+        margin-bottom: 20px;
+        display: block;
+      }
+
+      .about-text p {
+        color: #383526;
+        font-size: 1.05rem;
+        margin-bottom: 16px;
+        line-height: 1.7;
+      }
+
+      .features-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        margin-top: 24px;
+      }
+
+      .feature-card {
+        background-color: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 4px;
+        padding: 22px;
+      }
+
+      .feature-card h3 {
+        font-size: 1.15rem;
+        color: var(--forest-dark);
+        margin-bottom: 6px;
+      }
+
+      .feature-card p {
+        font-size: 0.92rem;
+        color: #555040;
+        line-height: 1.5;
+      }
+
+      /* Dark Contact Card */
+      .dark-contact-box {
+        background-color: var(--forest-dark);
+        color: #FBF8F0;
+        padding: 40px;
+        border-radius: 4px;
+        border: 1px solid var(--forest-mid);
+        margin-top: 48px;
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .dark-contact-box h3 {
+        color: #FBF8F0;
+        font-size: 1.9rem;
+      }
+
+      .dark-contact-box p {
+        color: #D3E0CD;
+        font-size: 1.05rem;
+      }
+
+      .phones-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+
+      .phone-badge {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        padding: 12px 22px;
+        border-radius: 4px;
+        color: #FFF;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 1.1rem;
+        transition: background 0.2s ease;
+      }
+
+      .phone-badge:hover {
+        background: rgba(255, 255, 255, 0.18);
+      }
+
+      /* Cabins Sections */
+      .cabin-section {
+        border-top: 1px solid var(--border);
+        padding: 92px 0;
+      }
+
+      .cabin-header {
+        text-align: center;
+        margin-bottom: 40px;
+      }
+
+      .cabin-name {
+        font-family: var(--font-hand);
+        font-size: 3.5rem;
+        color: var(--forest-mid);
+        line-height: 1;
+      }
+
+      .cabin-subtitle {
+        font-size: 2.2rem;
+        color: var(--forest-dark);
+        margin-bottom: 12px;
+      }
+
+      .cabin-location-tag {
+        display: inline-block;
+        background-color: rgba(58, 82, 48, 0.08);
+        color: var(--forest-mid);
+        border: 1px solid var(--border);
+        padding: 6px 18px;
+        border-radius: 50px;
+        font-size: 0.92rem;
+        font-weight: 600;
+      }
+
+      .cabin-description {
+        max-width: 840px;
+        margin: 24px auto 32px auto;
+        text-align: center;
+        font-size: 1.05rem;
+        color: #383526;
+        line-height: 1.7;
+      }
+
+      .amenities-list {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        margin-bottom: 40px;
+      }
+
+      .amenity-item {
+        background-color: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 4px;
+        padding: 9px 18px;
+        font-size: 0.94rem;
+        color: var(--text);
+        font-weight: 500;
+      }
+
+      /* Gallery System (CSS-only Expandable) */
+      .gallery-toggle {
+        display: none;
+      }
+
+      .gallery-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 18px;
+      }
+
+      .gallery-item {
+        position: relative;
+        aspect-ratio: 4/3;
+        overflow: hidden;
+        border-radius: 4px;
+        border: 1px solid var(--border);
+        background-color: var(--surface);
+      }
+
+      .gallery-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.4s ease;
+        display: block;
+      }
+
+      .gallery-item:hover img {
+        transform: scale(1.05);
+      }
+
+      .gallery-item .overlay-zoom {
+        position: absolute;
+        inset: 0;
+        background: rgba(30, 42, 26, 0.4);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+        color: #FFF;
+        font-size: 1.6rem;
+      }
+
+      .gallery-item:hover .overlay-zoom {
+        opacity: 1;
+      }
+
+      .hidden-item {
+        display: none;
+      }
+
+      /* Expand CSS for Bocian */
+      #gallery-toggle-bocian:checked ~ .gallery-grid .hidden-item {
+        display: block;
+      }
+
+      #gallery-toggle-bocian:checked ~ .expand-trigger-wrapper .txt-more {
+        display: none;
+      }
+
+      #gallery-toggle-bocian:not(:checked) ~ .expand-trigger-wrapper .txt-less {
+        display: none;
+      }
+
+      /* Expand CSS for Niedźwiadek */
+      #gallery-toggle-niedzwiadek:checked ~ .gallery-grid .hidden-item {
+        display: block;
+      }
+
+      #gallery-toggle-niedzwiadek:checked ~ .expand-trigger-wrapper .txt-more {
+        display: none;
+      }
+
+      #gallery-toggle-niedzwiadek:not(:checked) ~ .expand-trigger-wrapper .txt-less {
+        display: none;
+      }
+
+      .expand-trigger-wrapper {
+        text-align: center;
+        margin-top: 36px;
+      }
+
+      .btn-expand {
+        display: inline-block;
+        cursor: pointer;
+        background-color: var(--surface);
+        border: 1px solid var(--timber);
+        color: var(--timber);
+        padding: 12px 30px;
+        border-radius: 4px;
+        font-weight: 600;
+        font-size: 0.98rem;
+        transition: all 0.25s ease;
+      }
+
+      .btn-expand:hover {
+        background-color: var(--timber);
+        color: #FFF;
+      }
+
+      .cabin-cta-bar {
+        background-color: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 4px;
+        padding: 28px;
+        margin-top: 40px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+
+      .cabin-cta-text h4 {
+        font-size: 1.25rem;
+        color: var(--forest-dark);
+        margin-bottom: 4px;
+      }
+
+      .cabin-cta-text p {
+        font-size: 0.95rem;
+        color: #555040;
+      }
+
+      /* Reviews / Opinie */
+      .reviews-section {
+        background-color: var(--surface);
+        border-top: 1px solid var(--border);
+        border-bottom: 1px solid var(--border);
+      }
+
+      .reviews-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 24px;
+        margin-top: 40px;
+      }
+
+      .review-card {
+        background-color: var(--bg);
+        border: 1px solid var(--border);
+        border-radius: 4px;
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .review-stars {
+        color: #D4A359;
+        font-size: 1.1rem;
+        margin-bottom: 14px;
+      }
+
+      .review-quote {
+        font-style: italic;
+        font-size: 0.98rem;
+        color: #383526;
+        margin-bottom: 20px;
+        line-height: 1.65;
+      }
+
+      .review-author {
+        font-weight: 600;
+        font-size: 0.95rem;
+        color: var(--forest-dark);
+      }
+
+      .reviews-cta {
+        text-align: center;
+        margin-top: 40px;
+      }
+
+      .btn-outline {
+        display: inline-block;
+        padding: 12px 28px;
+        border: 1.5px solid var(--forest-mid);
+        color: var(--forest-mid);
+        text-decoration: none;
+        border-radius: 4px;
+        font-weight: 600;
+        transition: all 0.25s ease;
+      }
+
+      .btn-outline:hover {
+        background-color: var(--forest-mid);
+        color: #FFF;
+      }
+
+      /* Contact Section */
+      .contact-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+        align-items: stretch;
+      }
+
+      .contact-card-info {
+        background-color: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 4px;
+        padding: 36px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .contact-row {
+        display: flex;
+        align-items: flex-start;
+        gap: 16px;
+        margin-bottom: 24px;
+      }
+
+      .contact-icon {
+        font-size: 1.5rem;
+        color: var(--forest-mid);
+      }
+
+      .contact-detail h4 {
+        font-size: 1.1rem;
+        margin-bottom: 4px;
+      }
+
+      .contact-detail p, .contact-detail a {
+        color: #444;
+        text-decoration: none;
+        font-size: 1.02rem;
+      }
+
+      .contact-detail a.tel-link {
+        color: var(--forest-mid);
+        font-weight: 600;
+        font-size: 1.2rem;
+        display: inline-block;
+        margin-right: 12px;
+      }
+
+      .map-wrapper {
+        width: 100%;
+        height: 100%;
+        min-height: 440px;
+        border-radius: 4px;
+        overflow: hidden;
+        border: 1px solid var(--border);
+      }
+
+      .map-wrapper iframe {
+        width: 100%;
+        height: 100%;
+        min-height: 440px;
+        border: 0;
+      }
+
+      /* Lightbox Modal System (Pure CSS :target) */
+      .lightbox {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        background-color: rgba(18, 26, 16, 0.94);
+        display: none;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+      }
+
+      .lightbox:target {
+        display: flex;
+      }
+
+      .lightbox-content {
+        position: relative;
+        max-width: 90vw;
+        max-height: 90vh;
+      }
+
+      .lightbox-content img {
+        max-width: 90vw;
+        max-height: 85vh;
+        object-fit: contain;
+        border-radius: 4px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+      }
+
+      .lightbox-close {
+        position: absolute;
+        top: -44px;
+        right: 0;
+        color: #FFF;
+        font-size: 2.5rem;
+        text-decoration: none;
+        font-weight: 300;
+        line-height: 1;
+      }
+
+      /* Footer */
+      footer {
+        background-color: var(--forest-dark);
+        color: #E6EFE2;
+        padding: 64px 0 32px 0;
+        border-top: 1px solid var(--forest-mid);
+      }
+
+      .footer-grid {
+        display: grid;
+        grid-template-columns: 2fr 1fr 1fr;
+        gap: 40px;
+        margin-bottom: 40px;
+      }
+
+      .footer-brand .brand-main {
+        color: var(--muted);
+      }
+
+      .footer-brand .brand-sub {
+        color: #FFF;
+        font-size: 1.6rem;
+      }
+
+      .footer-brand .handwriting {
+        color: #A8C39B;
+        font-size: 1.8rem;
+        margin-top: 4px;
+        display: block;
+      }
+
+      .footer-col h4 {
+        color: #FFF;
+        font-size: 1.1rem;
+        margin-bottom: 16px;
+      }
+
+      .footer-col ul {
+        list-style: none;
+      }
+
+      .footer-col ul li {
+        margin-bottom: 10px;
+      }
+
+      .footer-col ul li a {
+        color: #C2D1BC;
+        text-decoration: none;
+        transition: color 0.2s;
+        font-size: 0.95rem;
+      }
+
+      .footer-col ul li a:hover {
+        color: #FFF;
+      }
+
+      .footer-bottom {
+        border-top: 1px solid rgba(255, 255, 255, 0.12);
+        padding-top: 24px;
+        text-align: center;
+        font-size: 0.88rem;
+        color: var(--muted);
+      }
+
+      /* Responsive Breakpoints */
+      @media (max-width: 868px) {
+        section {
+          padding: 60px 0;
+        }
+
+        .hero-title {
+          font-size: 2.8rem;
+        }
+
+        .hero-sub {
+          font-size: 2.5rem;
+        }
+
+        .about-grid, .contact-grid, .footer-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .hamburger {
+          display: flex;
+        }
+
+        .nav-toggle-input:checked ~ .hamburger span:nth-child(1) {
+          transform: translateY(7px) rotate(45deg);
+        }
+
+        .nav-toggle-input:checked ~ .hamburger span:nth-child(2) {
+          opacity: 0;
+          transform: scaleX(0);
+        }
+
+        .nav-toggle-input:checked ~ .hamburger span:nth-child(3) {
+          transform: translateY(-7px) rotate(-45deg);
+        }
+
+        .nav-links {
+          position: absolute;
+          top: 84px;
+          left: 0;
+          right: 0;
+          background-color: var(--surface);
+          border-bottom: 1px solid var(--border);
+          box-shadow: 0 16px 36px rgba(30, 42, 26, 0.14);
+          flex-direction: column;
+          padding: 24px;
+          gap: 16px;
+          opacity: 0;
+          visibility: hidden;
+          transform: translateY(-16px);
+          pointer-events: none;
+          transition: opacity 0.35s cubic-bezier(0.16, 1, 0.3, 1), transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), visibility 0.35s ease;
+        }
+
+        .nav-toggle-input:checked ~ .nav-links {
+          opacity: 1;
+          visibility: visible;
+          transform: translateY(0);
+          pointer-events: auto;
+        }
+
+        .nav-links li {
+          opacity: 0;
+          transform: translateY(-10px);
+          transition: opacity 0.3s cubic-bezier(0.16, 1, 0.3, 1), transform 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .nav-toggle-input:checked ~ .nav-links li {
+          opacity: 1;
+          transform: translateY(0);
+        }
+
+        .nav-toggle-input:checked ~ .nav-links li:nth-child(1) { transition-delay: 0.05s; }
+        .nav-toggle-input:checked ~ .nav-links li:nth-child(2) { transition-delay: 0.09s; }
+        .nav-toggle-input:checked ~ .nav-links li:nth-child(3) { transition-delay: 0.13s; }
+        .nav-toggle-input:checked ~ .nav-links li:nth-child(4) { transition-delay: 0.17s; }
+        .nav-toggle-input:checked ~ .nav-links li:nth-child(5) { transition-delay: 0.21s; }
+        .nav-toggle-input:checked ~ .nav-links li:nth-child(6) { transition-delay: 0.25s; }
+        .nav-toggle-input:checked ~ .nav-links li:nth-child(7) { transition-delay: 0.29s; }
+
+        .features-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .cabin-name {
+          font-size: 2.8rem;
+        }
+
+        .cabin-subtitle {
+          font-size: 1.8rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+
+    <!-- 1. NAVIGATION -->
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="#" class="brand-logo">
+          <span class="brand-main">Osada</span>
+          <span class="brand-sub">pod Baliszczami</span>
+        </a>
+
+        <input type="checkbox" id="nav-toggle" class="nav-toggle-input" />
+        <label for="nav-toggle" class="hamburger" aria-label="Otwórz menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+
+        <ul class="nav-links">
+          <li><a href="#o-nas">O Nas</a></li>
+          <li><a href="#bocian">Domek Bocian</a></li>
+          <li><a href="#niedzwiadek">Domek Niedźwiadek</a></li>
+          <li><a href="#galeria">Galeria</a></li>
+          <li><a href="#opinie">Opinie</a></li>
+          <li><a href="#kontakt">Kontakt</a></li>
+          <li><a href="#kontakt" class="btn-pill">Rezerwuj termin</a></li>
+        </ul>
+      </div>
+    </header>
+
+    <!-- 2. HERO -->
+    <section class="hero" id="hero">
+      <div class="container hero-content">
+        <span class="hero-badge">Terka · Bieszczady</span>
+        <h1 class="hero-title">
+          Osada
+          <span class="hero-sub">pod Baliszczami</span>
+        </h1>
+        <p class="hero-tagline">
+          Cisza, widoki, natura i szlaki tuż obok — idealne miejsce na reset od codzienności.
+        </p>
+        <div class="chips-list">
+          <span class="chip">🏡 Dwa domki</span>
+          <span class="chip">🌊 100m od Solinki</span>
+          <span class="chip">🚶 Szlaki tuż obok</span>
+          <span class="chip">🐶 Zwierzaki mile widziane</span>
+        </div>
+        <div class="hero-ctas">
+          <a href="tel:692196729" class="btn-primary">ZADZWOŃ: 692 196 729</a>
+          <a href="#domki" class="btn-secondary">ZOBACZ DOMKI</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. O NAS SECTION -->
+    <section id="o-nas">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text">
+            <h2>Prawdziwe Bieszczady</h2>
+            <span class="handwriting handwriting-sub">Spokój, las i szum wody</span>
+            <p>
+              Osada pod Baliszczami w Terce to wyjątkowe ustronie stworzone z miłości do bieszczadzkiej natury i prawdziwego spokoju. Położona zaledwie 100 metrów od rzeki Solinki, oferuje bezpośredni dostęp do prywatnego terenu rekreacyjnego nad wodą oraz niezrównany klimat polskiego górskiego zakątka.
+            </p>
+            <p>
+              Nasze dwa domki całoroczne — <strong>Domek Bocian</strong> oraz <strong>Domek Niedźwiadek</strong> — wykonane są z pachnącego drewna i zapewniają pełen komfort o każdej porze roku. To idealna baza wypadowa na szlaki Bieszczadzkiego Parku Narodowego oraz Jezioro Solińskie, a zarazem bezpieczna przystań dla rodzin z dziećmi i miłośników czworonogów.
+            </p>
+          </div>
+
+          <div class="features-grid">
+            <div class="feature-card">
+              <h3>🌊 100m od Solinki</h3>
+              <p>Prywatny teren rekreacyjny nad samą wodą. Kąpiele, chłodzenie w upalne dni i biesiady nad brzegiem.</p>
+            </div>
+            <div class="feature-card">
+              <h3>⛰️ Bieszczadzkie Szlaki</h3>
+              <p>Bliskość Połońi Wetlińskiej i Caryńskiej, szlaków pieszych oraz tras rowerowych w sercu natury.</p>
+            </div>
+            <div class="feature-card">
+              <h3>🐾 Zwierzaki Mile Widziane</h3>
+              <p>Pies to członek rodziny! Ogrodzony teren i mnóstwo zieleni do swobodnego biegania.</p>
+            </div>
+            <div class="feature-card">
+              <h3>🔥 Ognisko i Grill</h3>
+              <p>Prywatne paleniska na niezapomniane wieczory pod gwiaździstym bieszczadzkim niebem.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dark Contact Card -->
+        <div class="dark-contact-box">
+          <h3>Zaplanuj swój wypoczynek w Terce</h3>
+          <p>Chcesz zapytać o wolny termin lub dobrać domek dla swojej rodziny? Zadzwoń do nas bezpośrednio:</p>
+          <div class="phones-row">
+            <a href="tel:692196729" class="phone-badge">📞 692 196 729</a>
+            <a href="tel:604292478" class="phone-badge">📞 604 292 478</a>
+          </div>
+          <p style="font-size: 0.95rem; color: #A8C39B;">📍 Terka 15, 38-610 Solina · Bieszczady</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="ornament"><span class="orn-line"></span><span class="orn-mark">🌲</span><span class="orn-line"></span></div>
+
+    <!-- 4. DOMEK BOCIAN SECTION -->
+    <section id="bocian" class="cabin-section">
+      <div class="container" id="domki">
+        <div class="cabin-header">
+          <span class="cabin-name">Domek Bocian</span>
+          <h2 class="cabin-subtitle">Kameralny domek całoroczny dla 4–6 osób</h2>
+          <span class="cabin-location-tag">🌊 100m od rzeki Solinki · Dostęp do prywatnego terenu nad wodą</span>
+        </div>
+
+        <p class="cabin-description">
+          Domek Bocian to uroczy, wykończony w drewnie domek proponujący domową atmosferę i bezkompromisową bliskość natury. Wyposażony w dwie przytulne sypialnie na piętrze, salon z rozkładaną sofą i aneksem kuchennym, nowoczesną łazienkę oraz duży słoneczny taras z widokiem na bieszczadzkie wzgórza.
+        </p>
+
+        <div class="amenities-list">
+          <span class="amenity-item">🛏️ 2 sypialnie</span>
+          <span class="amenity-item">🛋️ Salon z sofą</span>
+          <span class="amenity-item">🍳 Aneks kuchenny</span>
+          <span class="amenity-item">🚿 Łazienka z prysznicem</span>
+          <span class="amenity-item">🌅 Taras</span>
+          <span class="amenity-item">🔥 Miejsce na grilla i ognisko</span>
+          <span class="amenity-item">👨‍👩‍👧‍👦 Dla rodzin z dziećmi</span>
+          <span class="amenity-item">🐶 Zwierzaki mile widziane</span>
+        </div>
+
+        <!-- Checkbox Expandable Gallery (Bocian - 13 images) -->
+        <input type="checkbox" id="gallery-toggle-bocian" class="gallery-toggle" />
+
+        <div class="gallery-grid">
+          <!-- First 7 visible -->
+          <div class="gallery-item">
+            <a href="#img-bocian-1">
+              <img src="https://i.ibb.co/Wv7Xn4G5/699840451-1013891934545579-7147845179630532226-n.jpg" alt="Domek Bocian - widok z zewnątrz" />
+              <div class="overlay-zoom">🔍</div>
+            </a>
+          </div>
+          <div class="gallery-item">
+            <a href="#img-bocian-2">
+              <img src="https://i.ibb.co/35Fy6TvZ/699572963-1013891877878918-7819190975254455781-n.jpg" alt="Domek Bocian - taras" />
+              <div class="overlay-zoom">🔍</div>
+            </a>
+          </div>
+          <div class="gallery-item">
+            <a href="#img-bocian-3">
+              <img src="https://i.ibb.co/spzkTDVH/699987535-1013891814545591-4568829162130398812-n.jpg" alt="Domek Bocian - salon" />
+              <div class="overlay-zoom">🔍</div>
+            </a>
+          </div>
+          <div class="gallery-item">
+            <a href="#img-bocian-4">
+              <img src="https://i.ibb.co/M3SBcnz/699806248-1013891774545595-4907460607873322144-n.jpg" alt="Domek Bocian - sypialnia" />
+              <div class="overlay-zoom">🔍</div>
+            </a>
+          </div>
+          <div class="gallery-item">
+            <a href="#img-bocian-5">
+              <img src="https://i.ibb.co/60vJbG1f/700078774-1013829694551803-3298092392458214085-n.jpg" alt="Domek Bocian - aneks kuchenny" />
+              <div class="overlay-zoom">🔍</div>
+            </a>
+          </div>
+          <div class="gallery-item">
+            <a href="#img-bocian-6">
+              <img src="https://i.ibb.co/Gf7XHzmB/699818249-1013829407885165-1362400116131496388-n.jpg" alt="Domek Bocian - łazienka" />
+              <div class="overlay-zoom">🔍</div>
+            </a>
+          </div>
+          <div class="gallery-item">
+            <a href="#img-bocian-7">
+              <img src="https://i.ibb.co/99xgp4vm/700606508-1013886067879499-8314712549634035271-n.jpg" alt="Domek Bocian - otoczenie" />
+              <div class="overlay-zoom">🔍</div>
+            </a>
+          </div>
+
+          <!-- Hidden 6 items -->
+          <div class="gallery-item hidden-item">
+            <a href="#img-bocian-8">
+              <img src="https://i.ibb.co/YmqKcSj/701664689-1013829651218474-3589845642252951914-n.jpg" alt="Domek Bocian - sypialnia 2" />
+              <div class="overlay-zoom">🔍</div>
+            </a>
+          </div>
+          <div class="gallery-item hidden-item">
+            <a href="#img-bocian-9">
+              <img src="https://i.ibb.co/bgQM6FtT/699949864-1013829564551816-6441878595779298140-n.jpg" alt="Domek Bocian - detale" />
+              <div class="overlay-zoom">🔍</div>
+            </a>
+          </div>
+          <div class="gallery-item hidden-item">
+            <a href="#img-bocian-10">
+              <img src="https://i.ibb.co/dJ1yKxrk/699544877-1013829524551820-8963256213155649930-n.jpg" alt="Domek Bocian - teren zielony" />
+              <div class="overlay-zoom">🔍</div>
+            </a>
+          </div>
+          <div class="gallery-item hidden-item">
+            <a href="#img-bocian-11">
+              <img src="https://i.ibb.co/1tsfN1xC/701157140-1013829434551829-600313382309362124-n.jpg" alt="Domek Bocian - odpoczynek" />
+              <div class="overlay-zoom">🔍</div>
+            </a>
+          </div>
+          <div class="gallery-item hidden-item">
+            <a href="#img-bocian-12">
+              <img src="https://i.ibb.co/SD2thj7z/699968543-1013891737878932-65536914188968758-n.jpg" alt="Domek Bocian - widok z tarasu" />
+              <div class="overlay-zoom">🔍</div>
+            </a>
+          </div>
+          <div class="gallery-item hidden-item">
+            <a href="#img-bocian-13">
+              <img src="https://i.ibb.co/1YM8q1LK/699978131-1013886024546170-5386496092449905854-n.jpg" alt="Domek Bocian - bieszczadzki klimat" />
+              <div class="overlay-zoom">🔍</div>
+            </a>
+          </div>
+        </div>
+
+        <div class="expand-trigger-wrapper">
+          <label for="gallery-toggle-bocian" class="btn-expand">
+            <span class="txt-more">Pokaż pełną galerię Domku Bocian (13 zdjęć) 📸</span>
+            <span class="txt-less">Zwiń galerię ⬆️</span>
+          </label>
+        </div>
+
+        <div class="cabin-cta-bar">
+          <div class="cabin-cta-text">
+            <h4>Rezerwacja Domku Bocian</h4>
+            <p>Zadzwoń do nas i zapytaj o wolny termin:</p>
+          </div>
+          <div class="phones-row">
+            <a href="tel:692196729" class="btn-pill">📞 692 196 729</a>
+            <a href="tel:604292478" class="btn-pill">📞 604 292 478</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ornament"><span class="orn-line"></span><span class="orn-mark">🌲</span><span class="orn-line"></span></div>
+
+    <!-- 5. DOMEK NIEDŹWIADEK SECTION -->
+    <section id="niedzwiadek" class="cabin-section">
+      <div class="container">
+        <div class="cabin-header">
+          <span class="cabin-name">Domek Niedźwiadek</span>
+          <h2 class="cabin-subtitle">Przestronny domek całoroczny dla 6–8 osób</h2>
+          <span class="cabin-location-tag">🌊 100m od rzeki Solinki · Dostęp do wody i plac zabaw</span>
+        </div>
+
+        <p class="cabin-description">
+          Domek Niedźwiadek to obszerniejszy domek drewniany dedykowany większym rodzinom lub grupom przyjaciół. Posiada aż 3 osobne sypialnie, duży salon z częścią jadalnianą, bogato wyposażony aneks kuchenny oraz zadaszony taras. Tuż obok znajduje się bezpieczny plac zabaw dla najmłodszych i miejsce na wieczorne ogniska.
+        </p>
+
+        <div class="amenities-list">
+          <span class="amenity-item">🛏️ 3 sypialnie</span>
+          <span class="amenity-item">🛋️ Salon z sofą</span>
+          <span class="amenity-item">🍳 Aneks kuchenny</span>
+          <span class="amenity-item">🚿 Łazienka z prysznicem</span>
+          <span class="amenity-item">🌅 Taras</span>
+          <span class="amenity-item">🔥 Grill i ognisko</span>
+          <span class="amenity-item">👨‍👩‍👧‍👦 Plac zabaw dla dzieci</span>
+          <span class="amenity-item">🐶 Zwierzaki mile widziane</span>
+        </div>
+
+        <!-- Checkbox Expandable Gallery (Niedźwiadek - 12 images) -->
+        <input type="checkbox" id="gallery-toggle-niedzwiadek" class="gallery-toggle" />
+
+        <div class="gallery-grid">
+          <!-- First 6 visible -->
+          <div class="gallery-item">
+            <a href="#img-niedzwiadek-1">
+              <img src="https://i.ibb.co/hn7gW2w/700096842-1013809164553856-8212234275916599513-n.jpg" alt="Domek Niedźwiadek - widok z zewnątrz" />
+              <div class="overlay-zoom">🔍</div>
+            </a>
+          </div>
+          <div class="gallery-item">
+            <a href="#img-niedzwiadek-2">
+              <img src="https://i.ibb.co/FLPq0JxB/700854026-1013809044553868-2935350963053059415-n.jpg" alt="Domek Niedźwiadek - wewnątrz" />
+              <div class="overlay-zoom">🔍</div>
+            </a>
+          </div>
+          <div class="gallery-item">
+            <a href="#img-niedzwiadek-3">
+              <img src="https://i.ibb.co/5WNtBrCT/699928381-1013809117887194-6427049258697760291-n.jpg" alt="Domek Niedźwiadek - salon i drewniany klimat" />
+              <div class="overlay-zoom">🔍</div>
+            </a>
+          </div>
+          <div class="gallery-item">
+            <a href="#img-niedzwiadek-4">
+              <img src="https://i.ibb.co/PsCdvZym/700069856-1013809074553865-4804081611043671278-n.jpg" alt="Domek Niedźwiadek - sypialnia" />
+              <div class="overlay-zoom">🔍</div>
+            </a>
+          </div>
+          <div class="gallery-item">
+            <a href="#img-niedzwiadek-5">
+              <img src="https://i.ibb.co/FLMhyvK1/700854055-1013809001220539-6928099362344171572-n.jpg" alt="Domek Niedźwiadek - wnętrze" />
+              <div class="overlay-zoom">🔍</div>
+            </a>
+          </div>
+          <div class="gallery-item">
+            <a href="#img-niedzwiadek-6">
+              <img src="https://i.ibb.co/WvYPgQp6/700272406-1013808954553877-1745302227677305718-n.jpg" alt="Domek Niedźwiadek - kuchnia i jadalnia" />
+              <div class="overlay-zoom">🔍</div>
+            </a>
+          </div>
+
+          <!-- Hidden 6 items -->
+          <div class="gallery-item hidden-item">
+            <a href="#img-niedzwiadek-7">
+              <img src="https://i.ibb.co/VGc32s5/700014859-1013808831220556-3723775936453050659-n.jpg" alt="Domek Niedźwiadek - szczegóły wnętrza" />
+              <div class="overlay-zoom">🔍</div>
+            </a>
+          </div>
+          <div class="gallery-item hidden-item">
+            <a href="#img-niedzwiadek-8">
+              <img src="https://i.ibb.co/F4YPTBkQ/701216815-1013808864553886-3907186372789282215-n.jpg" alt="Domek Niedźwiadek - łazienka" />
+              <div class="overlay-zoom">🔍</div>
+            </a>
+          </div>
+          <div class="gallery-item hidden-item">
+            <a href="#img-niedzwiadek-9">
+              <img src="https://i.ibb.co/Sh1P5MV/699397720-1013808907887215-2692707624321204877-n.jpg" alt="Domek Niedźwiadek - taras i ogród" />
+              <div class="overlay-zoom">🔍</div>
+            </a>
+          </div>
+          <div class="gallery-item hidden-item">
+            <a href="#img-niedzwiadek-10">
+              <img src="https://i.ibb.co/bp21JMn/699874854-1013808744553898-7127123480567803960-n.jpg" alt="Domek Niedźwiadek - otoczenie i zielona Osada" />
+              <div class="overlay-zoom">🔍</div>
+            </a>
+          </div>
+          <div class="gallery-item hidden-item">
+            <a href="#img-niedzwiadek-11">
+              <img src="https://i.ibb.co/21V4MYxb/700154976-1013808781220561-1978148722079697806-n.jpg" alt="Domek Niedźwiadek - teren rekreacyjny" />
+              <div class="overlay-zoom">🔍</div>
+            </a>
+          </div>
+          <div class="gallery-item hidden-item">
+            <a href="#img-niedzwiadek-12">
+              <img src="https://i.ibb.co/kbs7772/699851422-1013814097886696-6199573970266187631-n.jpg" alt="Domek Niedźwiadek - widok na góry" />
+              <div class="overlay-zoom">🔍</div>
+            </a>
+          </div>
+        </div>
+
+        <div class="expand-trigger-wrapper">
+          <label for="gallery-toggle-niedzwiadek" class="btn-expand">
+            <span class="txt-more">Pokaż pełną galerię Domku Niedźwiadek (12 zdjęć) 📸</span>
+            <span class="txt-less">Zwiń galerię ⬆️</span>
+          </label>
+        </div>
+
+        <div class="cabin-cta-bar">
+          <div class="cabin-cta-text">
+            <h4>Rezerwacja Domku Niedźwiadek</h4>
+            <p>Zapytaj o wolny termin i szczegóły rezerwacji:</p>
+          </div>
+          <div class="phones-row">
+            <a href="tel:692196729" class="btn-pill">📞 692 196 729</a>
+            <a href="tel:604292478" class="btn-pill">📞 604 292 478</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ornament" id="galeria"><span class="orn-line"></span><span class="orn-mark">🌲</span><span class="orn-line"></span></div>
+
+    <!-- 6. OPINIE SECTION -->
+    <section id="opinie" class="reviews-section">
+      <div class="container">
+        <div style="text-align: center; margin-bottom: 32px;">
+          <h2>Co Mówią Nasi Goście</h2>
+          <span class="handwriting" style="font-size: 2rem;">Prawdziwe opinie z Bieszczad</span>
+        </div>
+
+        <div class="reviews-grid">
+          <div class="review-card">
+            <div>
+              <div class="review-stars">★★★★★</div>
+              <p class="review-quote">
+                „Cudowne miejsce na prawdziwy reset! Zapach drewna w domku, szum Solinki oddalonej o parę kroków i niesamowity spokój wokół. Domek Bocian czysty, świetnie wyposażony i bardzo przytulny. Gospodarze niezwykle gościnni. Mój pies był zachwycony terenami do spacerów!”
+              </p>
+            </div>
+            <div class="review-author">Katarzyna i Maciej z Warszawy</div>
+          </div>
+
+          <div class="review-card">
+            <div>
+              <div class="review-stars">★★★★★</div>
+              <p class="review-quote">
+                „Spędziliśmy tydzień w Domku Niedźwiadek z trójką dzieci. Przestronne sypialnie, plac zabaw tuż przy tarasie i idealne miejsce na wieczorne ogniska. Dzieci zachwycone kąpielami w rzece Solince, a my widokami i ciszą. Z całego serca polecam!”
+              </p>
+            </div>
+            <div class="review-author">Piotr K. z rodziną</div>
+          </div>
+
+          <div class="review-card">
+            <div>
+              <div class="review-stars">★★★★★</div>
+              <p class="review-quote">
+                „Jeśli szukacie Bieszczad bez komercji, zgiełku i tłumów, Osada pod Baliszczami w Terce to strzał w dziesiątkę. Poranna kawa na tarasie z widokiem na góry nie ma sobie równych. Bardzo dziękujemy za wspaniałą gościnę!”
+              </p>
+            </div>
+            <div class="review-author">Anna i Tomasz</div>
+          </div>
+        </div>
+
+        <div class="reviews-cta">
+          <a href="https://www.facebook.com/profile.php?id=100080517551939" target="_blank" rel="noopener noreferrer" class="btn-outline">
+            Zobacz więcej opinii i zdjęć na Facebooku 👍
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. KONTAKT SECTION -->
+    <section id="kontakt">
+      <div class="container">
+        <div style="text-align: center; margin-bottom: 40px;">
+          <h2>Kontakt i Rezerwacja</h2>
+          <span class="handwriting" style="font-size: 2.1rem;">Zapraszamy do Terki w Bieszczadach</span>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card-info">
+            <div>
+              <div class="contact-row">
+                <div class="contact-icon">📍</div>
+                <div class="contact-detail">
+                  <h4>Adres Osady</h4>
+                  <p>Terka 15, 38-610 Solina</p>
+                  <p style="font-size: 0.9rem; color: #777;">Gmina Solina, Powiat Leski, Bieszczady</p>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-icon">📞</div>
+                <div class="contact-detail">
+                  <h4>Rezerwacje Telefoniczne</h4>
+                  <a href="tel:692196729" class="tel-link">692 196 729</a>
+                  <a href="tel:604292478" class="tel-link">604 292 478</a>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-icon">👍</div>
+                <div class="contact-detail">
+                  <h4>Oficjalny Profil Facebook</h4>
+                  <a href="https://www.facebook.com/profile.php?id=100080517551939" target="_blank" rel="noopener noreferrer" style="color: var(--forest-mid); font-weight: 500;">
+                    facebook.com/Osada-pod-Baliszczami
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-row">
+                <div class="contact-icon">🌲</div>
+                <div class="contact-detail">
+                  <h4>Informacje Praktyczne</h4>
+                  <p style="font-size: 0.93rem;">Rezerwacji dokonujemy telefonicznie. Zachęcamy do kontaktu w celu sprawdzenia wolnych terminów oraz omówienia szczegółów przyjazdu ze zwierzakami.</p>
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--border);">
+              <a href="tel:692196729" class="btn-primary" style="display: block; text-align: center;">ZADZWOŃ TERAZ: 692 196 729</a>
+            </div>
+          </div>
+
+          <div class="map-wrapper">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10427.638421008681!2d22.4285!3d49.2558!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x473c242001555555%3A0x1!2sTerka%2015%2C%2038-610%20Terka!5e0!3m2!1spl!2spl!4v1700000000000!5m2!1spl!2spl"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Mapa dojazdu Osada pod Baliszczami Terka">
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. FOOTER -->
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="#" class="brand-logo" style="margin-bottom: 12px;">
+              <span class="brand-main">Osada</span>
+              <span class="brand-sub">pod Baliszczami</span>
+            </a>
+            <span class="handwriting">Twój bieszczadzki azyl</span>
+            <p style="margin-top: 12px; font-size: 0.92rem; color: #B3C4AE; max-width: 400px;">
+              Całoroczne domki w drewnie w miejscowości Terka. 100m od rzeki Solinki, spokój, wygoda i przyroda na wyciągnięcie ręki.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h4>Nawigacja</h4>
+            <ul>
+              <li><a href="#o-nas">O Nas</a></li>
+              <li><a href="#bocian">Domek Bocian</a></li>
+              <li><a href="#niedzwiadek">Domek Niedźwiadek</a></li>
+              <li><a href="#opinie">Opinie Gości</a></li>
+              <li><a href="#kontakt">Kontakt</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Kontakt</h4>
+            <ul>
+              <li><a href="tel:692196729">📞 692 196 729</a></li>
+              <li><a href="tel:604292478">📞 604 292 478</a></li>
+              <li><span>📍 Terka 15, 38-610</span></li>
+              <li><a href="https://www.facebook.com/profile.php?id=100080517551939" target="_blank" rel="noopener noreferrer">👍 Facebook</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>© 2026 Osada pod Baliszczami · Terka, Bieszczady. Wszystkie prawa zastrzeżone.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- LIGHTBOX MODALS (Pure CSS :target - ZERO JavaScript) -->
+    <!-- Bocian Lightboxes (1..13) -->
+    <div id="img-bocian-1" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/Wv7Xn4G5/699840451-1013891934545579-7147845179630532226-n.jpg" alt="Domek Bocian" /></div></div>
+    <div id="img-bocian-2" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/35Fy6TvZ/699572963-1013891877878918-7819190975254455781-n.jpg" alt="Domek Bocian" /></div></div>
+    <div id="img-bocian-3" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/spzkTDVH/699987535-1013891814545591-4568829162130398812-n.jpg" alt="Domek Bocian" /></div></div>
+    <div id="img-bocian-4" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/M3SBcnz/699806248-1013891774545595-4907460607873322144-n.jpg" alt="Domek Bocian" /></div></div>
+    <div id="img-bocian-5" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/60vJbG1f/700078774-1013829694551803-3298092392458214085-n.jpg" alt="Domek Bocian" /></div></div>
+    <div id="img-bocian-6" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/Gf7XHzmB/699818249-1013829407885165-1362400116131496388-n.jpg" alt="Domek Bocian" /></div></div>
+    <div id="img-bocian-7" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/99xgp4vm/700606508-1013886067879499-8314712549634035271-n.jpg" alt="Domek Bocian" /></div></div>
+    <div id="img-bocian-8" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/YmqKcSj/701664689-1013829651218474-3589845642252951914-n.jpg" alt="Domek Bocian" /></div></div>
+    <div id="img-bocian-9" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/bgQM6FtT/699949864-1013829564551816-6441878595779298140-n.jpg" alt="Domek Bocian" /></div></div>
+    <div id="img-bocian-10" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/dJ1yKxrk/699544877-1013829524551820-8963256213155649930-n.jpg" alt="Domek Bocian" /></div></div>
+    <div id="img-bocian-11" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/1tsfN1xC/701157140-1013829434551829-600313382309362124-n.jpg" alt="Domek Bocian" /></div></div>
+    <div id="img-bocian-12" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/SD2thj7z/699968543-1013891737878932-65536914188968758-n.jpg" alt="Domek Bocian" /></div></div>
+    <div id="img-bocian-13" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/1YM8q1LK/699978131-1013886024546170-5386496092449905854-n.jpg" alt="Domek Bocian" /></div></div>
+
+    <!-- Niedźwiadek Lightboxes (1..12) -->
+    <div id="img-niedzwiadek-1" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/hn7gW2w/700096842-1013809164553856-8212234275916599513-n.jpg" alt="Domek Niedźwiadek" /></div></div>
+    <div id="img-niedzwiadek-2" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/FLPq0JxB/700854026-1013809044553868-2935350963053059415-n.jpg" alt="Domek Niedźwiadek" /></div></div>
+    <div id="img-niedzwiadek-3" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/5WNtBrCT/699928381-1013809117887194-6427049258697760291-n.jpg" alt="Domek Niedźwiadek" /></div></div>
+    <div id="img-niedzwiadek-4" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/PsCdvZym/700069856-1013809074553865-4804081611043671278-n.jpg" alt="Domek Niedźwiadek" /></div></div>
+    <div id="img-niedzwiadek-5" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/FLMhyvK1/700854055-1013809001220539-6928099362344171572-n.jpg" alt="Domek Niedźwiadek" /></div></div>
+    <div id="img-niedzwiadek-6" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/WvYPgQp6/700272406-1013808954553877-1745302227677305718-n.jpg" alt="Domek Niedźwiadek" /></div></div>
+    <div id="img-niedzwiadek-7" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/VGc32s5/700014859-1013808831220556-3723775936453050659-n.jpg" alt="Domek Niedźwiadek" /></div></div>
+    <div id="img-niedzwiadek-8" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/F4YPTBkQ/701216815-1013808864553886-3907186372789282215-n.jpg" alt="Domek Niedźwiadek" /></div></div>
+    <div id="img-niedzwiadek-9" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/Sh1P5MV/699397720-1013808907887215-2692707624321204877-n.jpg" alt="Domek Niedźwiadek" /></div></div>
+    <div id="img-niedzwiadek-10" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/bp21JMn/699874854-1013808744553898-7127123480567803960-n.jpg" alt="Domek Niedźwiadek" /></div></div>
+    <div id="img-niedzwiadek-11" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/21V4MYxb/700154976-1013808781220561-1978148722079697806-n.jpg" alt="Domek Niedźwiadek" /></div></div>
+    <div id="img-niedzwiadek-12" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/kbs7772/699851422-1013814097886696-6199573970266187631-n.jpg" alt="Domek Niedźwiadek" /></div></div>
+
+  </body>
+</html>
