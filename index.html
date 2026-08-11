@@ -7,6 +7,12 @@
     <meta name="description" content="Osada pod Baliszczami — domki całoroczne w Terce, Bieszczady. Domek Bocian i Domek Niedźwiadek, 100m od Solinki. Rezerwacje: 692 196 729" />
     <link rel="icon" type="image/jpeg" href="https://i.ibb.co/DPYshThj/280612309-146694561259127-3544269504972317734-n.jpg" />
     
+    <!-- Preconnect for fast image loading -->
+    <link rel="preconnect" href="https://i.ibb.co" crossorigin />
+    <link rel="dns-prefetch" href="https://i.ibb.co" />
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
+    <link rel="dns-prefetch" href="https://images.unsplash.com" />
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -476,6 +482,8 @@
         border-radius: 4px;
         border: 1px solid var(--border);
         background-color: var(--surface);
+        content-visibility: auto;
+        contain-intrinsic-size: 1px 250px;
       }
 
       .gallery-item img {
@@ -484,6 +492,7 @@
         object-fit: cover;
         transition: transform 0.4s ease;
         display: block;
+        transform: translateZ(0);
       }
 
       .gallery-item:hover img {
@@ -819,8 +828,26 @@
         color: var(--muted);
       }
 
-      /* Responsive Breakpoints */
+      /* Responsive Breakpoints & Mobile Optimization */
       @media (max-width: 868px) {
+        header.site-header {
+          backdrop-filter: none;
+          -webkit-backdrop-filter: none;
+          background-color: rgba(251, 248, 240, 0.98);
+        }
+
+        .chip {
+          backdrop-filter: none;
+          -webkit-backdrop-filter: none;
+          background: rgba(30, 42, 26, 0.82);
+        }
+
+        .lightbox {
+          backdrop-filter: none;
+          -webkit-backdrop-filter: none;
+          background-color: rgba(18, 26, 16, 0.96);
+        }
+
         section {
           padding: 60px 0;
         }
@@ -1046,43 +1073,43 @@
           <!-- First 7 visible -->
           <div class="gallery-item">
             <a href="#img-bocian-1">
-              <img src="https://i.ibb.co/Wv7Xn4G5/699840451-1013891934545579-7147845179630532226-n.jpg" alt="Domek Bocian - widok z zewnątrz" />
+              <img src="https://i.ibb.co/Wv7Xn4G5/699840451-1013891934545579-7147845179630532226-n.jpg" alt="Domek Bocian - widok z zewnątrz" loading="lazy" decoding="async" width="400" height="300" />
               <div class="overlay-zoom">🔍</div>
             </a>
           </div>
           <div class="gallery-item">
             <a href="#img-bocian-2">
-              <img src="https://i.ibb.co/35Fy6TvZ/699572963-1013891877878918-7819190975254455781-n.jpg" alt="Domek Bocian - taras" />
+              <img src="https://i.ibb.co/35Fy6TvZ/699572963-1013891877878918-7819190975254455781-n.jpg" alt="Domek Bocian - taras" loading="lazy" decoding="async" width="400" height="300" />
               <div class="overlay-zoom">🔍</div>
             </a>
           </div>
           <div class="gallery-item">
             <a href="#img-bocian-3">
-              <img src="https://i.ibb.co/spzkTDVH/699987535-1013891814545591-4568829162130398812-n.jpg" alt="Domek Bocian - salon" />
+              <img src="https://i.ibb.co/spzkTDVH/699987535-1013891814545591-4568829162130398812-n.jpg" alt="Domek Bocian - salon" loading="lazy" decoding="async" width="400" height="300" />
               <div class="overlay-zoom">🔍</div>
             </a>
           </div>
           <div class="gallery-item">
             <a href="#img-bocian-4">
-              <img src="https://i.ibb.co/M3SBcnz/699806248-1013891774545595-4907460607873322144-n.jpg" alt="Domek Bocian - sypialnia" />
+              <img src="https://i.ibb.co/M3SBcnz/699806248-1013891774545595-4907460607873322144-n.jpg" alt="Domek Bocian - sypialnia" loading="lazy" decoding="async" width="400" height="300" />
               <div class="overlay-zoom">🔍</div>
             </a>
           </div>
           <div class="gallery-item">
             <a href="#img-bocian-5">
-              <img src="https://i.ibb.co/60vJbG1f/700078774-1013829694551803-3298092392458214085-n.jpg" alt="Domek Bocian - aneks kuchenny" />
+              <img src="https://i.ibb.co/60vJbG1f/700078774-1013829694551803-3298092392458214085-n.jpg" alt="Domek Bocian - aneks kuchenny" loading="lazy" decoding="async" width="400" height="300" />
               <div class="overlay-zoom">🔍</div>
             </a>
           </div>
           <div class="gallery-item">
             <a href="#img-bocian-6">
-              <img src="https://i.ibb.co/Gf7XHzmB/699818249-1013829407885165-1362400116131496388-n.jpg" alt="Domek Bocian - łazienka" />
+              <img src="https://i.ibb.co/Gf7XHzmB/699818249-1013829407885165-1362400116131496388-n.jpg" alt="Domek Bocian - łazienka" loading="lazy" decoding="async" width="400" height="300" />
               <div class="overlay-zoom">🔍</div>
             </a>
           </div>
           <div class="gallery-item">
             <a href="#img-bocian-7">
-              <img src="https://i.ibb.co/99xgp4vm/700606508-1013886067879499-8314712549634035271-n.jpg" alt="Domek Bocian - otoczenie" />
+              <img src="https://i.ibb.co/99xgp4vm/700606508-1013886067879499-8314712549634035271-n.jpg" alt="Domek Bocian - otoczenie" loading="lazy" decoding="async" width="400" height="300" />
               <div class="overlay-zoom">🔍</div>
             </a>
           </div>
@@ -1090,37 +1117,37 @@
           <!-- Hidden 6 items -->
           <div class="gallery-item hidden-item">
             <a href="#img-bocian-8">
-              <img src="https://i.ibb.co/YmqKcSj/701664689-1013829651218474-3589845642252951914-n.jpg" alt="Domek Bocian - sypialnia 2" />
+              <img src="https://i.ibb.co/YmqKcSj/701664689-1013829651218474-3589845642252951914-n.jpg" alt="Domek Bocian - sypialnia 2" loading="lazy" decoding="async" width="400" height="300" />
               <div class="overlay-zoom">🔍</div>
             </a>
           </div>
           <div class="gallery-item hidden-item">
             <a href="#img-bocian-9">
-              <img src="https://i.ibb.co/bgQM6FtT/699949864-1013829564551816-6441878595779298140-n.jpg" alt="Domek Bocian - detale" />
+              <img src="https://i.ibb.co/bgQM6FtT/699949864-1013829564551816-6441878595779298140-n.jpg" alt="Domek Bocian - detale" loading="lazy" decoding="async" width="400" height="300" />
               <div class="overlay-zoom">🔍</div>
             </a>
           </div>
           <div class="gallery-item hidden-item">
             <a href="#img-bocian-10">
-              <img src="https://i.ibb.co/dJ1yKxrk/699544877-1013829524551820-8963256213155649930-n.jpg" alt="Domek Bocian - teren zielony" />
+              <img src="https://i.ibb.co/dJ1yKxrk/699544877-1013829524551820-8963256213155649930-n.jpg" alt="Domek Bocian - teren zielony" loading="lazy" decoding="async" width="400" height="300" />
               <div class="overlay-zoom">🔍</div>
             </a>
           </div>
           <div class="gallery-item hidden-item">
             <a href="#img-bocian-11">
-              <img src="https://i.ibb.co/1tsfN1xC/701157140-1013829434551829-600313382309362124-n.jpg" alt="Domek Bocian - odpoczynek" />
+              <img src="https://i.ibb.co/1tsfN1xC/701157140-1013829434551829-600313382309362124-n.jpg" alt="Domek Bocian - odpoczynek" loading="lazy" decoding="async" width="400" height="300" />
               <div class="overlay-zoom">🔍</div>
             </a>
           </div>
           <div class="gallery-item hidden-item">
             <a href="#img-bocian-12">
-              <img src="https://i.ibb.co/SD2thj7z/699968543-1013891737878932-65536914188968758-n.jpg" alt="Domek Bocian - widok z tarasu" />
+              <img src="https://i.ibb.co/SD2thj7z/699968543-1013891737878932-65536914188968758-n.jpg" alt="Domek Bocian - widok z tarasu" loading="lazy" decoding="async" width="400" height="300" />
               <div class="overlay-zoom">🔍</div>
             </a>
           </div>
           <div class="gallery-item hidden-item">
             <a href="#img-bocian-13">
-              <img src="https://i.ibb.co/1YM8q1LK/699978131-1013886024546170-5386496092449905854-n.jpg" alt="Domek Bocian - bieszczadzki klimat" />
+              <img src="https://i.ibb.co/1YM8q1LK/699978131-1013886024546170-5386496092449905854-n.jpg" alt="Domek Bocian - bieszczadzki klimat" loading="lazy" decoding="async" width="400" height="300" />
               <div class="overlay-zoom">🔍</div>
             </a>
           </div>
@@ -1179,37 +1206,37 @@
           <!-- First 6 visible -->
           <div class="gallery-item">
             <a href="#img-niedzwiadek-1">
-              <img src="https://i.ibb.co/hn7gW2w/700096842-1013809164553856-8212234275916599513-n.jpg" alt="Domek Niedźwiadek - widok z zewnątrz" />
+              <img src="https://i.ibb.co/hn7gW2w/700096842-1013809164553856-8212234275916599513-n.jpg" alt="Domek Niedźwiadek - widok z zewnątrz" loading="lazy" decoding="async" width="400" height="300" />
               <div class="overlay-zoom">🔍</div>
             </a>
           </div>
           <div class="gallery-item">
             <a href="#img-niedzwiadek-2">
-              <img src="https://i.ibb.co/FLPq0JxB/700854026-1013809044553868-2935350963053059415-n.jpg" alt="Domek Niedźwiadek - wewnątrz" />
+              <img src="https://i.ibb.co/FLPq0JxB/700854026-1013809044553868-2935350963053059415-n.jpg" alt="Domek Niedźwiadek - wewnątrz" loading="lazy" decoding="async" width="400" height="300" />
               <div class="overlay-zoom">🔍</div>
             </a>
           </div>
           <div class="gallery-item">
             <a href="#img-niedzwiadek-3">
-              <img src="https://i.ibb.co/5WNtBrCT/699928381-1013809117887194-6427049258697760291-n.jpg" alt="Domek Niedźwiadek - salon i drewniany klimat" />
+              <img src="https://i.ibb.co/5WNtBrCT/699928381-1013809117887194-6427049258697760291-n.jpg" alt="Domek Niedźwiadek - salon i drewniany klimat" loading="lazy" decoding="async" width="400" height="300" />
               <div class="overlay-zoom">🔍</div>
             </a>
           </div>
           <div class="gallery-item">
             <a href="#img-niedzwiadek-4">
-              <img src="https://i.ibb.co/PsCdvZym/700069856-1013809074553865-4804081611043671278-n.jpg" alt="Domek Niedźwiadek - sypialnia" />
+              <img src="https://i.ibb.co/PsCdvZym/700069856-1013809074553865-4804081611043671278-n.jpg" alt="Domek Niedźwiadek - sypialnia" loading="lazy" decoding="async" width="400" height="300" />
               <div class="overlay-zoom">🔍</div>
             </a>
           </div>
           <div class="gallery-item">
             <a href="#img-niedzwiadek-5">
-              <img src="https://i.ibb.co/FLMhyvK1/700854055-1013809001220539-6928099362344171572-n.jpg" alt="Domek Niedźwiadek - wnętrze" />
+              <img src="https://i.ibb.co/FLMhyvK1/700854055-1013809001220539-6928099362344171572-n.jpg" alt="Domek Niedźwiadek - wnętrze" loading="lazy" decoding="async" width="400" height="300" />
               <div class="overlay-zoom">🔍</div>
             </a>
           </div>
           <div class="gallery-item">
             <a href="#img-niedzwiadek-6">
-              <img src="https://i.ibb.co/WvYPgQp6/700272406-1013808954553877-1745302227677305718-n.jpg" alt="Domek Niedźwiadek - kuchnia i jadalnia" />
+              <img src="https://i.ibb.co/WvYPgQp6/700272406-1013808954553877-1745302227677305718-n.jpg" alt="Domek Niedźwiadek - kuchnia i jadalnia" loading="lazy" decoding="async" width="400" height="300" />
               <div class="overlay-zoom">🔍</div>
             </a>
           </div>
@@ -1217,37 +1244,37 @@
           <!-- Hidden 6 items -->
           <div class="gallery-item hidden-item">
             <a href="#img-niedzwiadek-7">
-              <img src="https://i.ibb.co/VGc32s5/700014859-1013808831220556-3723775936453050659-n.jpg" alt="Domek Niedźwiadek - szczegóły wnętrza" />
+              <img src="https://i.ibb.co/VGc32s5/700014859-1013808831220556-3723775936453050659-n.jpg" alt="Domek Niedźwiadek - szczegóły wnętrza" loading="lazy" decoding="async" width="400" height="300" />
               <div class="overlay-zoom">🔍</div>
             </a>
           </div>
           <div class="gallery-item hidden-item">
             <a href="#img-niedzwiadek-8">
-              <img src="https://i.ibb.co/F4YPTBkQ/701216815-1013808864553886-3907186372789282215-n.jpg" alt="Domek Niedźwiadek - łazienka" />
+              <img src="https://i.ibb.co/F4YPTBkQ/701216815-1013808864553886-3907186372789282215-n.jpg" alt="Domek Niedźwiadek - łazienka" loading="lazy" decoding="async" width="400" height="300" />
               <div class="overlay-zoom">🔍</div>
             </a>
           </div>
           <div class="gallery-item hidden-item">
             <a href="#img-niedzwiadek-9">
-              <img src="https://i.ibb.co/Sh1P5MV/699397720-1013808907887215-2692707624321204877-n.jpg" alt="Domek Niedźwiadek - taras i ogród" />
+              <img src="https://i.ibb.co/Sh1P5MV/699397720-1013808907887215-2692707624321204877-n.jpg" alt="Domek Niedźwiadek - taras i ogród" loading="lazy" decoding="async" width="400" height="300" />
               <div class="overlay-zoom">🔍</div>
             </a>
           </div>
           <div class="gallery-item hidden-item">
             <a href="#img-niedzwiadek-10">
-              <img src="https://i.ibb.co/bp21JMn/699874854-1013808744553898-7127123480567803960-n.jpg" alt="Domek Niedźwiadek - otoczenie i zielona Osada" />
+              <img src="https://i.ibb.co/bp21JMn/699874854-1013808744553898-7127123480567803960-n.jpg" alt="Domek Niedźwiadek - otoczenie i zielona Osada" loading="lazy" decoding="async" width="400" height="300" />
               <div class="overlay-zoom">🔍</div>
             </a>
           </div>
           <div class="gallery-item hidden-item">
             <a href="#img-niedzwiadek-11">
-              <img src="https://i.ibb.co/21V4MYxb/700154976-1013808781220561-1978148722079697806-n.jpg" alt="Domek Niedźwiadek - teren rekreacyjny" />
+              <img src="https://i.ibb.co/21V4MYxb/700154976-1013808781220561-1978148722079697806-n.jpg" alt="Domek Niedźwiadek - teren rekreacyjny" loading="lazy" decoding="async" width="400" height="300" />
               <div class="overlay-zoom">🔍</div>
             </a>
           </div>
           <div class="gallery-item hidden-item">
             <a href="#img-niedzwiadek-12">
-              <img src="https://i.ibb.co/kbs7772/699851422-1013814097886696-6199573970266187631-n.jpg" alt="Domek Niedźwiadek - widok na góry" />
+              <img src="https://i.ibb.co/kbs7772/699851422-1013814097886696-6199573970266187631-n.jpg" alt="Domek Niedźwiadek - widok na góry" loading="lazy" decoding="async" width="400" height="300" />
               <div class="overlay-zoom">🔍</div>
             </a>
           </div>
@@ -1434,33 +1461,33 @@
 
     <!-- LIGHTBOX MODALS (Pure CSS :target - ZERO JavaScript) -->
     <!-- Bocian Lightboxes (1..13) -->
-    <div id="img-bocian-1" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/Wv7Xn4G5/699840451-1013891934545579-7147845179630532226-n.jpg" alt="Domek Bocian" /></div></div>
-    <div id="img-bocian-2" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/35Fy6TvZ/699572963-1013891877878918-7819190975254455781-n.jpg" alt="Domek Bocian" /></div></div>
-    <div id="img-bocian-3" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/spzkTDVH/699987535-1013891814545591-4568829162130398812-n.jpg" alt="Domek Bocian" /></div></div>
-    <div id="img-bocian-4" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/M3SBcnz/699806248-1013891774545595-4907460607873322144-n.jpg" alt="Domek Bocian" /></div></div>
-    <div id="img-bocian-5" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/60vJbG1f/700078774-1013829694551803-3298092392458214085-n.jpg" alt="Domek Bocian" /></div></div>
-    <div id="img-bocian-6" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/Gf7XHzmB/699818249-1013829407885165-1362400116131496388-n.jpg" alt="Domek Bocian" /></div></div>
-    <div id="img-bocian-7" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/99xgp4vm/700606508-1013886067879499-8314712549634035271-n.jpg" alt="Domek Bocian" /></div></div>
-    <div id="img-bocian-8" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/YmqKcSj/701664689-1013829651218474-3589845642252951914-n.jpg" alt="Domek Bocian" /></div></div>
-    <div id="img-bocian-9" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/bgQM6FtT/699949864-1013829564551816-6441878595779298140-n.jpg" alt="Domek Bocian" /></div></div>
-    <div id="img-bocian-10" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/dJ1yKxrk/699544877-1013829524551820-8963256213155649930-n.jpg" alt="Domek Bocian" /></div></div>
-    <div id="img-bocian-11" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/1tsfN1xC/701157140-1013829434551829-600313382309362124-n.jpg" alt="Domek Bocian" /></div></div>
-    <div id="img-bocian-12" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/SD2thj7z/699968543-1013891737878932-65536914188968758-n.jpg" alt="Domek Bocian" /></div></div>
-    <div id="img-bocian-13" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/1YM8q1LK/699978131-1013886024546170-5386496092449905854-n.jpg" alt="Domek Bocian" /></div></div>
+    <div id="img-bocian-1" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/Wv7Xn4G5/699840451-1013891934545579-7147845179630532226-n.jpg" alt="Domek Bocian" loading="lazy" decoding="async" /></div></div>
+    <div id="img-bocian-2" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/35Fy6TvZ/699572963-1013891877878918-7819190975254455781-n.jpg" alt="Domek Bocian" loading="lazy" decoding="async" /></div></div>
+    <div id="img-bocian-3" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/spzkTDVH/699987535-1013891814545591-4568829162130398812-n.jpg" alt="Domek Bocian" loading="lazy" decoding="async" /></div></div>
+    <div id="img-bocian-4" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/M3SBcnz/699806248-1013891774545595-4907460607873322144-n.jpg" alt="Domek Bocian" loading="lazy" decoding="async" /></div></div>
+    <div id="img-bocian-5" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/60vJbG1f/700078774-1013829694551803-3298092392458214085-n.jpg" alt="Domek Bocian" loading="lazy" decoding="async" /></div></div>
+    <div id="img-bocian-6" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/Gf7XHzmB/699818249-1013829407885165-1362400116131496388-n.jpg" alt="Domek Bocian" loading="lazy" decoding="async" /></div></div>
+    <div id="img-bocian-7" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/99xgp4vm/700606508-1013886067879499-8314712549634035271-n.jpg" alt="Domek Bocian" loading="lazy" decoding="async" /></div></div>
+    <div id="img-bocian-8" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/YmqKcSj/701664689-1013829651218474-3589845642252951914-n.jpg" alt="Domek Bocian" loading="lazy" decoding="async" /></div></div>
+    <div id="img-bocian-9" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/bgQM6FtT/699949864-1013829564551816-6441878595779298140-n.jpg" alt="Domek Bocian" loading="lazy" decoding="async" /></div></div>
+    <div id="img-bocian-10" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/dJ1yKxrk/699544877-1013829524551820-8963256213155649930-n.jpg" alt="Domek Bocian" loading="lazy" decoding="async" /></div></div>
+    <div id="img-bocian-11" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/1tsfN1xC/701157140-1013829434551829-600313382309362124-n.jpg" alt="Domek Bocian" loading="lazy" decoding="async" /></div></div>
+    <div id="img-bocian-12" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/SD2thj7z/699968543-1013891737878932-65536914188968758-n.jpg" alt="Domek Bocian" loading="lazy" decoding="async" /></div></div>
+    <div id="img-bocian-13" class="lightbox"><div class="lightbox-content"><a href="#bocian" class="lightbox-close">&times;</a><img src="https://i.ibb.co/1YM8q1LK/699978131-1013886024546170-5386496092449905854-n.jpg" alt="Domek Bocian" loading="lazy" decoding="async" /></div></div>
 
     <!-- Niedźwiadek Lightboxes (1..12) -->
-    <div id="img-niedzwiadek-1" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/hn7gW2w/700096842-1013809164553856-8212234275916599513-n.jpg" alt="Domek Niedźwiadek" /></div></div>
-    <div id="img-niedzwiadek-2" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/FLPq0JxB/700854026-1013809044553868-2935350963053059415-n.jpg" alt="Domek Niedźwiadek" /></div></div>
-    <div id="img-niedzwiadek-3" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/5WNtBrCT/699928381-1013809117887194-6427049258697760291-n.jpg" alt="Domek Niedźwiadek" /></div></div>
-    <div id="img-niedzwiadek-4" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/PsCdvZym/700069856-1013809074553865-4804081611043671278-n.jpg" alt="Domek Niedźwiadek" /></div></div>
-    <div id="img-niedzwiadek-5" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/FLMhyvK1/700854055-1013809001220539-6928099362344171572-n.jpg" alt="Domek Niedźwiadek" /></div></div>
-    <div id="img-niedzwiadek-6" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/WvYPgQp6/700272406-1013808954553877-1745302227677305718-n.jpg" alt="Domek Niedźwiadek" /></div></div>
-    <div id="img-niedzwiadek-7" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/VGc32s5/700014859-1013808831220556-3723775936453050659-n.jpg" alt="Domek Niedźwiadek" /></div></div>
-    <div id="img-niedzwiadek-8" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/F4YPTBkQ/701216815-1013808864553886-3907186372789282215-n.jpg" alt="Domek Niedźwiadek" /></div></div>
-    <div id="img-niedzwiadek-9" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/Sh1P5MV/699397720-1013808907887215-2692707624321204877-n.jpg" alt="Domek Niedźwiadek" /></div></div>
-    <div id="img-niedzwiadek-10" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/bp21JMn/699874854-1013808744553898-7127123480567803960-n.jpg" alt="Domek Niedźwiadek" /></div></div>
-    <div id="img-niedzwiadek-11" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/21V4MYxb/700154976-1013808781220561-1978148722079697806-n.jpg" alt="Domek Niedźwiadek" /></div></div>
-    <div id="img-niedzwiadek-12" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/kbs7772/699851422-1013814097886696-6199573970266187631-n.jpg" alt="Domek Niedźwiadek" /></div></div>
+    <div id="img-niedzwiadek-1" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/hn7gW2w/700096842-1013809164553856-8212234275916599513-n.jpg" alt="Domek Niedźwiadek" loading="lazy" decoding="async" /></div></div>
+    <div id="img-niedzwiadek-2" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/FLPq0JxB/700854026-1013809044553868-2935350963053059415-n.jpg" alt="Domek Niedźwiadek" loading="lazy" decoding="async" /></div></div>
+    <div id="img-niedzwiadek-3" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/5WNtBrCT/699928381-1013809117887194-6427049258697760291-n.jpg" alt="Domek Niedźwiadek" loading="lazy" decoding="async" /></div></div>
+    <div id="img-niedzwiadek-4" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/PsCdvZym/700069856-1013809074553865-4804081611043671278-n.jpg" alt="Domek Niedźwiadek" loading="lazy" decoding="async" /></div></div>
+    <div id="img-niedzwiadek-5" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/FLMhyvK1/700854055-1013809001220539-6928099362344171572-n.jpg" alt="Domek Niedźwiadek" loading="lazy" decoding="async" /></div></div>
+    <div id="img-niedzwiadek-6" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/WvYPgQp6/700272406-1013808954553877-1745302227677305718-n.jpg" alt="Domek Niedźwiadek" loading="lazy" decoding="async" /></div></div>
+    <div id="img-niedzwiadek-7" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/VGc32s5/700014859-1013808831220556-3723775936453050659-n.jpg" alt="Domek Niedźwiadek" loading="lazy" decoding="async" /></div></div>
+    <div id="img-niedzwiadek-8" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/F4YPTBkQ/701216815-1013808864553886-3907186372789282215-n.jpg" alt="Domek Niedźwiadek" loading="lazy" decoding="async" /></div></div>
+    <div id="img-niedzwiadek-9" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/Sh1P5MV/699397720-1013808907887215-2692707624321204877-n.jpg" alt="Domek Niedźwiadek" loading="lazy" decoding="async" /></div></div>
+    <div id="img-niedzwiadek-10" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/bp21JMn/699874854-1013808744553898-7127123480567803960-n.jpg" alt="Domek Niedźwiadek" loading="lazy" decoding="async" /></div></div>
+    <div id="img-niedzwiadek-11" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/21V4MYxb/700154976-1013808781220561-1978148722079697806-n.jpg" alt="Domek Niedźwiadek" loading="lazy" decoding="async" /></div></div>
+    <div id="img-niedzwiadek-12" class="lightbox"><div class="lightbox-content"><a href="#niedzwiadek" class="lightbox-close">&times;</a><img src="https://i.ibb.co/kbs7772/699851422-1013814097886696-6199573970266187631-n.jpg" alt="Domek Niedźwiadek" loading="lazy" decoding="async" /></div></div>
 
   </body>
 </html>
